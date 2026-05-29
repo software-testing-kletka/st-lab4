@@ -1,0 +1,22 @@
+# Local JMeter 5.6 (скачивается в .tools/)
+.tools/apache-jmeter-5.6.3.tgz
+
+# JMeter run artifacts
+results/*.jtl
+results/*-report/
+results/*.csv
+results/*-metrics.json
+
+# Local secrets (copy from user.properties.example)
+jmeter/user.properties
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="tpo-lab4" default="help" basedir=".">
+    <property name="run" location="scripts/run_lab.sh"/>
+
+    <target name="help" description="Список команд">
+        <exec executable="bash" failonerror="true">
+            <arg value="${run}"/>
+            <arg value="help"/>
+        </exec>
+    </target>
+
+    <target name="check" description="localhost:8080">
+        <exec executable="bash" failonerror="true">
+            <arg value="${run}"/>
+            <arg value="check"/>
+        </exec>
+    </target>
+
+    <target name="smoke" description="Короткий прогон">
+        <exec executable="bash" failonerror="true">
+            <arg value="${run}"/>
+            <arg value="smoke"/>
+        </exec>
+    </target>
+
+    <target name="load" description="config 1,2,3">
+        <exec executable="bash" failonerror="true">
+            <arg value="${run}"/>
+            <arg value="load"/>
+        </exec>
+    </target>
+
+    <target name="stress" description="9..27 потоков">
+        <exec executable="bash" failonerror="true">
+            <arg value="${run}"/>
+            <arg value="stress"/>
+        </exec>
+    </target>
+
+    <target name="negative" description="HTTP 403">
+        <exec executable="bash" failonerror="true">
+            <arg value="${run}"/>
+            <arg value="negative"/>
+        </exec>
+    </target>
+
+    <target name="parse" description="JTL → JSON">
+        <exec executable="bash" failonerror="true">
+            <arg value="${run}"/>
+            <arg value="parse"/>
+        </exec>
+    </target>
+
+    <target name="plot" description="PNG в graphs/">
+        <exec executable="bash" failonerror="true">
+            <arg value="${run}"/>
+            <arg value="plot"/>
+        </exec>
+    </target>
+
+    <target name="clean" description="Очистить артефакты">
+        <exec executable="bash" failonerror="true">
+            <arg value="${run}"/>
+            <arg value="clean"/>
+        </exec>
+    </target>
+</project>
